@@ -4,5 +4,5 @@ _During the continuous development process of Merger, many careful consideration
 
 _I as the maintainer of this project, have very limited talent and ability to code, so both the tech-stack used and the code quality of this project, remain at very low, entry-level. Please do feel free however, to improve this project in any means, by submitting suggestions and pull requests, as long as your purposed change follow the general direction of this project._
 
-_Nevertheless, this project is delivered to you at the best of personal ability, and all due user experience considerations._
+_Nevertheless, this project is delivered to you at the best of personal ability, and all due user experience considerations. Do put your faith in Merger, and enjoy using it._
 

@@ -1,2 +1,1 @@
-中文文档
-英文文档
+This Wiki is currently in work. For now, refer to the latest Release Notes and other available information. Check back soon for the ultimate documentation!

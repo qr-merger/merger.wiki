@@ -1,1 +1,0 @@
-Thank you for supporting Merger. We outline the feature and usage of merger here, so that you are guided and supported.
